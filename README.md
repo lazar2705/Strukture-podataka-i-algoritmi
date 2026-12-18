@@ -6,7 +6,7 @@ Dvije verzije rešavača sudokua u Pythonu, zasnovane na rekurziji i backtrackin
 
 - `sudoku_v1.py` – osnovni backtracking: polja se popunjavaju redom, a provjera prolazi kroz red, kolonu i kvadrat. Učitavanje provjerava ulaz, a `pocetna_ispravna` provjerava da se zadate cifre ne sudaraju.
 - `sudoku_v2.py` – skupovi za redove, kolone i kvadrate (provjera O(1)), lista praznih polja i izbor polja sa najmanje kandidata (MRV).
-- `eksperiment.py` – poređenje obje verzije na 6 zagonetki (broj rekurzivnih poziva i vrijeme, najmanje od 5 pokretanja). Za v1 važi limit od 1 000 000 poziva, a svako rješenje se provjerava funkcijom `je_validno`.
+- `eksperiment.py` – poređenje obje verzije na 6 zagonetki (broj rekurzivnih poziva i vrijeme, najmanje od 5 pokretanja). Za v1 važi limit od 1 000 000 poziva, a svako rešenje se provjerava funkcijom `je_validno`.
 
 ## Pokretanje
 
@@ -31,7 +31,7 @@ python eksperiment.py
 | Teška 2       | 1 000 000 |         6,3323 | prekinut  |       719 |         0,0101 |
 | Posebno teška | 1 000 000 |         6,1789 | prekinut  |    58 234 |         1,3894 |
 
-Sva pronađena rješenja su ispravna. v1 je na zagonetkama „Teška 2” i „Posebno teška” prekinut nakon milion poziva, bez rješenja. v2 rješava sve zagonetke, uz 4 do preko 1 300 puta manje poziva. Vremena zavise od računara (ovdje Windows 11, Python 3.14), a broj poziva je uvijek isti.
+Sva pronađena rješenja su ispravna. v1 je na zagonetkama „Teška 2” i „Posebno teška” prekinut nakon milion poziva, bez rješenja. v2 rješava sve zagonetke, uz 4 do preko 1300 puta manje poziva. Vremena zavise od računara (ovdje Windows 11, Python 3.14), a broj poziva je uvijek isti.
 
 ![Poređenje](grafik_poredjenje.png)
 
