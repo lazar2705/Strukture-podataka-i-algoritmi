@@ -1,0 +1,7 @@
+zagonetka;v1_pozivi;v1_vrijeme;v1_prekinut;v1_ispravno;v2_pozivi;v2_vrijeme;v2_ispravno
+Laka;201;0.001019;False;True;50;0.000407;True
+Srednja 1;4209;0.021674;False;True;52;0.000363;True
+Srednja 2;8970;0.046925;False;True;220;0.001957;True
+Teska 1;335638;2.046882;False;True;4876;0.046474;True
+Teska 2;1000000;6.332309;True;False;719;0.010121;True
+Posebno teska;1000000;6.178894;True;False;58234;1.389363;True
